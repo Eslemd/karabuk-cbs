@@ -1,0 +1,49 @@
+{
+  "name": "cbs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "data:update": "tsx scripts/fetchInstitutions.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@turf/turf": "^7.5.1",
+    "@types/leaflet": "^1.9.23",
+    "@types/leaflet.heat": "^0.2.5",
+    "@types/leaflet.markercluster": "^1.5.6",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "leaflet": "^1.9.4",
+    "leaflet.heat": "^1.0.1",
+    "leaflet.markercluster": "^1.5.3",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "osmtogeojson": "^3.0.0-beta.5",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "@xmldom/xmldom": "^0.9.10",
+    "domutils": "^4.0.3"
+  }
+}

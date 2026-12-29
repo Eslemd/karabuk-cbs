@@ -1,0 +1,11 @@
+[out:json][timeout:25];area["ISO3166-2"="TR-78"]->.a;(
+rel["ISO3166-2"="TR-78"];
+rel(area.a)[boundary=administrative];
+nwr(area.a)[amenity~"school|hospital|clinic|university|police|townhall|fire_station|courthouse|post_office|library|college"];
+nwr(area.a)[office=government];
+nwr(area.a)[name~"Müdürlüğü|Valiliği|Belediye|AFAD|Kaymakamlığı|Sağlığı|Adliye|Fakültesi"];
+node(area.a)[place~"city|town"];
+node(area.a)[highway=bus_stop];
+way(area.a)[highway~"^(trunk|primary|secondary|tertiary|residential|motorway)$"];
+way(area.a)[railway=rail];way(area.a)[waterway~"river|stream"];
+way(area.a)[landuse~"residential|industrial|grass"];way(area.a)[leisure=park];);out geom;
